@@ -14,7 +14,7 @@ const settings: Settings = {
   shopNameKm: 'ស្នាក់ការ កាហ្វេ',
   taglineEn: 'Fresh coffee, better moments.',
   taglineKm: 'កាហ្វេស្រស់ សម្រាប់ពេលវេលាដ៏ល្អរបស់អ្នក',
-  logo: '/coffe_snaca/images/logo/logo.png',
+  logo: '/snaca_cafe/images/logo/logo.png',
   heroImages: [],
   phone: '',
   addressEn: '',

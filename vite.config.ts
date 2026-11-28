@@ -15,7 +15,7 @@ import { shopIdentity } from './vite/shop-identity.ts'
  * only shapes local `dev` and `preview` — keep it matching the repo so what
  * you see locally is what ships.
  */
-const base = process.env.VITE_BASE ?? '/coffe_snaca/'
+const base = process.env.VITE_BASE ?? '/snaca_cafe/'
 
 /**
  * GitHub Pages has no SPA rewrite, so refreshing `/coffee-menu/menu/latte`

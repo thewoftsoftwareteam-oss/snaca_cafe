@@ -18,7 +18,7 @@ Customer phone → scan QR → GitHub Pages → React app → public/data/db.jso
 
 ```bash
 npm install
-npm run dev          # http://localhost:5173/coffe_snaca/
+npm run dev          # http://localhost:5173/snaca_cafe/
 ```
 
 The dev server serves `public/data/db.json` directly, so there is nothing else
@@ -315,14 +315,14 @@ riel figure instead would produce prices `npm run validate` rejects.
 Each table gets its own link:
 
 ```
-https://thorng-vanthiev.github.io/coffe_snaca/?table=05
+https://thewoftsoftwareteam-oss.github.io/snaca_cafe/?table=05
 ```
 
 Print the list, then paste the URLs into any QR generator:
 
 ```bash
-npm run tables -- https://thorng-vanthiev.github.io/coffe_snaca/
-npm run tables -- https://thorng-vanthiev.github.io/coffe_snaca/ --write   # writes table-links.md
+npm run tables -- https://thewoftsoftwareteam-oss.github.io/snaca_cafe/
+npm run tables -- https://thewoftsoftwareteam-oss.github.io/snaca_cafe/ --write   # writes table-links.md
 ```
 
 Add or remove tables in the `tables` array in `db.json`. A link pointing at a
@@ -333,8 +333,8 @@ never an error (spec §21).
 
 ## Deployment
 
-Live at **https://thorng-vanthiev.github.io/coffe_snaca/**
-(repository: `THORNG-VANTHIEV/coffe_snaca`).
+Live at **https://thewoftsoftwareteam-oss.github.io/snaca_cafe/**
+(repository: `thewoftsoftwareteam-oss/snaca_cafe`).
 
 **Pushing to `main` is the publish button.** There is no staging site: the
 workflow in `.github/workflows/deploy.yml` runs `npm run check`, builds, and
@@ -366,7 +366,7 @@ published at `/` automatically.
 
 ### The base path
 
-`vite.config.ts` defaults to `base: '/coffe_snaca/'` to match the repository
+`vite.config.ts` defaults to `base: '/snaca_cafe/'` to match the repository
 name (spec §52). This default only affects local `dev` and `preview` — CI sets
 `VITE_BASE` itself. Override it for any other host:
 
@@ -381,7 +381,7 @@ Nothing in the source assumes the app runs at `/` — image paths from
 
 ### Deep links on GitHub Pages
 
-GitHub Pages has no SPA rewrite, so refreshing `/coffe_snaca/menu/espresso`
+GitHub Pages has no SPA rewrite, so refreshing `/snaca_cafe/menu/espresso`
 would normally 404. A generated `404.html` bounces the request back into the
 app, and a snippet in `index.html` restores the address before React Router
 reads it. Both are produced automatically from `base` — see the
